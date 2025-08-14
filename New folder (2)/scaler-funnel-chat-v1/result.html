@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Your Plan & Email</title>
+<link rel="stylesheet" href="assets/style.css"/></head>
+<body>
+<div class="container">
+  <div class="header"><div class="avatar">S</div><div><div class="title">Your Personalized Plan</div><small class="muted">Save or send a follow‑up</small></div></div>
+  <div class="chat" id="wrap">
+    <div class="card">
+      <div class="badge" id="persona">Persona: …</div>
+      <h2 class="title" id="recTitle" style="margin:8px 0 6px">Recommended class</h2>
+      <p id="recBody"><i>Loading…</i></p>
+      <div class="quick" id="chips"></div>
+      <div style="margin-top:10px">
+        <a id="join" class="btn" target="_blank" rel="noopener">Book the free live class</a>
+        <button id="print" class="btn alt">Download plan (PDF)</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="h3">Email draft</div>
+      <div class="grid" style="display:grid;gap:10px">
+        <input id="to" placeholder="Recipient (you@example.com)" class="input"/>
+        <input id="subj" class="input"/>
+        <textarea id="body" rows="8" class="input"></textarea>
+      </div>
+      <div style="margin-top:8px"><button id="copy" class="btn">Copy email</button></div>
+      <small class="muted">Paste into Gmail / Mailchimp as needed.</small>
+    </div>
+  </div>
+</div>
+<script src="js/result.js"></script>
+</body></html>

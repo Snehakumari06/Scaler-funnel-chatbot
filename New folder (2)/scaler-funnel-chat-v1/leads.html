@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Leads</title>
+<link rel="stylesheet" href="assets/style.css"/></head>
+<body>
+<div class="container">
+  <div class="header"><div class="avatar">S</div><div><div class="title">Leads (Local)</div><small class="muted">Export CSV • Clear</small></div></div>
+  <div class="chat">
+    <div class="card">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px">
+        <select id="filter" class="input" style="max-width:220px"><option value="">Filter by grade</option><option>A</option><option>B</option><option>C</option><option>D</option></select>
+        <button id="export" class="btn">Export CSV</button>
+        <button id="clear" class="btn alt">Clear all</button>
+      </div>
+      <table class="table" id="tbl"><thead><tr><th>Email</th><th>Goal</th><th>Exp</th><th>Track</th><th>Urgency</th><th>Slot</th><th>Grade</th><th>Created</th></tr></thead><tbody></tbody></table>
+      <small class="muted">Key: <code>mentor_leads</code> in localStorage</small>
+    </div>
+  </div>
+</div>
+<script src="js/leads.js"></script>
+</body></html>
